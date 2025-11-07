@@ -1,0 +1,11 @@
+{
+  "name": "demo-jenkins-npm",
+  "version": "1.0.0",
+  "description": "Proyecto de ejemplo básico para integración con Jenkins",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Hector",
+  "license": "MIT"
+}
